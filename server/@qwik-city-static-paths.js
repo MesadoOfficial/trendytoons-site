@@ -1,4 +1,4 @@
-const staticPaths = new Set(["/","/favicon.svg","/manifest.json","/q-manifest.json","/sitemap.xml"]);
+const staticPaths = new Set(["/","/favicon.svg","/logo.jpg","/manifest.json","/q-manifest.json","/sitemap.xml"]);
 function isStaticPath(method, url) {
   if (method.toUpperCase() !== 'GET') {
     return false;
