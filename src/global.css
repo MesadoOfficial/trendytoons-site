@@ -1,0 +1,37 @@
+@import url("https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;500;600;700;800&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-trendy-950 font-body text-white antialiased;
+  }
+}
+
+@layer components {
+  .section-container {
+    @apply mx-auto max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-trendy-500 px-6 py-3 font-semibold text-white shadow-lg shadow-trendy-600/30 transition-all hover:bg-trendy-400 hover:shadow-trendy-500/40 active:scale-95;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border-2 border-trendy-400/50 bg-trendy-900/50 px-6 py-3 font-semibold text-trendy-100 backdrop-blur-sm transition-all hover:border-trendy-300 hover:bg-trendy-800/60 active:scale-95;
+  }
+
+  .card {
+    @apply rounded-2xl border border-trendy-700/40 bg-trendy-900/40 p-6 backdrop-blur-sm transition-all hover:border-trendy-500/50 hover:bg-trendy-900/60;
+  }
+
+  .gradient-text {
+    @apply bg-gradient-to-r from-trendy-300 via-trendy-400 to-pink-300 bg-clip-text text-transparent;
+  }
+}

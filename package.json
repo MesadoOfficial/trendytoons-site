@@ -1,0 +1,45 @@
+{
+  "name": "trendytoons-site",
+  "version": "1.0.0",
+  "description": "TrendyToons — Kids animation YouTube channel website",
+  "type": "module",
+  "scripts": {
+    "build": "qwik build",
+    "build.client": "vite build",
+    "build.server": "qwik check-client src dist && vite build -c adapters/static/vite.config.ts",
+    "build.preview": "vite build --ssr src/entry.preview.tsx",
+    "build.types": "tsc --incremental --noEmit",
+    "dev": "vite --mode ssr",
+    "dev.debug": "node --inspect-brk ./node_modules/vite/bin/vite.js --mode ssr --force",
+    "fmt": "prettier --write .",
+    "fmt.check": "prettier --check .",
+    "lint": "eslint \"src/**/*.ts*\"",
+    "preview": "qwik build preview && vite preview --open",
+    "start": "vite --open --mode ssr",
+    "qwik": "qwik"
+  },
+  "devDependencies": {
+    "@builder.io/qwik": "^1.14.1",
+    "@builder.io/qwik-city": "^1.14.1",
+    "@types/eslint": "8.56.10",
+    "@types/node": "^20.14.11",
+    "@typescript-eslint/eslint-plugin": "7.16.1",
+    "@typescript-eslint/parser": "7.16.1",
+    "autoprefixer": "^10.4.19",
+    "eslint": "8.57.0",
+    "eslint-plugin-qwik": "^1.14.1",
+    "postcss": "^8.4.39",
+    "prettier": "3.3.3",
+    "tailwindcss": "^3.4.6",
+    "typescript": "5.5.3",
+    "undici": "*",
+    "vite": "5.3.5",
+    "vite-tsconfig-paths": "^4.3.2"
+  },
+  "dependencies": {
+    "lucide": "^0.468.0"
+  },
+  "engines": {
+    "node": ">=18.17.0"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "TrendyToons",
+  "short_name": "TrendyToons",
+  "description": "Original kids animations on YouTube",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#2e1065",
+  "theme_color": "#7c3aed",
+  "icons": [
+    {
+      "src": "/logo.jpg",
+      "sizes": "900x900",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ]
+}
